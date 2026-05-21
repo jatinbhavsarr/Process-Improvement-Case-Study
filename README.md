@@ -1,0 +1,2 @@
+# process-improvement-case-study-1
+Process Improvent case study focused on digitizing and optimizing the OPD registration process in a government hospital. The project analyzes manual workflow inefficiencies, identifies root causes using stakeholder mapping and 5 Whys analysis, and proposes a digitally integrated To-Be process with centralized patient records, automated registration, and real-time database integration. Deliverables include BRD, UAT plan, process flow diagrams, gap analysis, executive summary, and stakeholder documentation.
